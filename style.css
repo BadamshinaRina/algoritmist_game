@@ -1,0 +1,194 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    user-select: none;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    max-width: 850px;
+    width: 95%;
+    text-align: center;
+}
+
+h1 {
+    color: #2b6cb0;
+    margin-top: 0;
+    font-size: 26px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    background: #ebf8ff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.timer {
+    color: #e53e3e;
+}
+
+.game-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.grid-board {
+    display: grid;
+    gap: 2px;
+    background-color: #cbd5e0;
+    border: 2px solid #2d3748;
+    padding: 2px;
+}
+
+.cell {
+    width: 34px;
+    height: 34px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: #1a202c;
+    cursor: pointer;
+    transition: background-color 0.1s;
+}
+
+.cell.selecting {
+    background-color: #bee3f8;
+    color: #2b6cb0;
+}
+
+.cell.found {
+    background-color: #c6f6d5;
+    color: #22543d;
+}
+
+.sidebar {
+    background: #f7fafc;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 15px 20px;
+    min-width: 190px;
+    text-align: left;
+}
+
+.sidebar h3 {
+    margin: 0 0 12px 0;
+    color: #2d3748;
+    font-size: 18px;
+    border-bottom: 1px solid #cbd5e0;
+    padding-bottom: 6px;
+}
+
+.word-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.word-item {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2d3748;
+    padding: 4px 8px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+/* Стиль для найденного и зачёркнутого слова */
+.word-item.crossed {
+    text-decoration: line-through;
+    color: #718096;
+    background-color: #c6f6d5;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin: 15px auto;
+    max-width: 450px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 10px;
+    font-size: 18px;
+    border: 2px solid #cbd5e0;
+    border-radius: 8px;
+    outline: none;
+    text-transform: uppercase;
+}
+
+button {
+    padding: 10px 22px;
+    font-size: 17px;
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #2b6cb0;
+}
+
+.restart-btn {
+    margin-top: 15px;
+    background: #718096;
+}
+
+.pieces-bar {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 2px solid #edf2f7;
+    font-size: 17px;
+}
+
+.final-pieces-box {
+    margin: 20px 0;
+    font-size: 24px;
+}
+
+.piece {
+    display: inline-block;
+    background: #fefcbf;
+    border: 2px solid #ecc94b;
+    padding: 5px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 0 5px;
+}
+
+.message {
+    height: 22px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.hidden {
+    display: none;
+}
